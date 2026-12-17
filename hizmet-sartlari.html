@@ -8,20 +8,25 @@
         body { font-family: Arial, sans-serif; line-height: 1.6; background-color: #f9f9f9; color: #333; padding: 20px; margin: 0; }
         .container { max-width: 800px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
         .lang-selector { text-align: right; margin-bottom: 20px; }
-        select { padding: 8px 12px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; outline: none; background-color: #f8f9fa; }
-        .content-section { display: none; }
+        select { padding: 8px 12px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; background-color: #f8f9fa; }
+        .content-section { display: none; overflow-wrap: break-word; }
         .content-section.active { display: block; }
-        h1 { color: #2c3e50; font-size: 24px; border-bottom: 2px solid #eee; padding-bottom: 10px;}
-        h2 { color: #34495e; margin-top: 20px; font-size: 18px;}
-        a { color: #3498db; text-decoration: none; }
+        .updated { color: #666; font-size: 14px; }
+        h1 { color: #2c3e50; font-size: 24px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 24px; font-size: 18px; }
+        ul { margin-top: 10px; margin-bottom: 15px; padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: #1f6fa8; }
         .rtl { direction: rtl; text-align: right; }
+        .rtl ul { padding-right: 20px; padding-left: 0; }
+        @media (max-width: 480px) { body { padding: 8px; } .container { padding: 18px; } }
     </style>
 </head>
 <body>
 
 <div class="container">
     <div class="lang-selector">
-        <select id="langSwitch" onchange="changeLanguage()">
+        <select id="langSwitch" aria-label="Dil / Language" onchange="changeLanguage()">
             <option value="tr">🇹🇷 Türkçe</option>
             <option value="en">🇬🇧 English</option>
             <option value="de">🇩🇪 Deutsch</option>
@@ -33,120 +38,430 @@
         </select>
     </div>
 
-    <!-- 1. TÜRKÇE -->
-    <div id="tr" class="content-section active">
+    <div id="tr" lang="tr" class="content-section active">
         <h1>Hizmet Şartları</h1>
-        <p><strong>Son Güncelleme:</strong> 7 Kasım 2026</p>
-        <p>Bu şartlar, MZF Digital tarafından geliştirilen "Zikirmatik & Namaz Vakitleri" uygulamasını kullanımınızı düzenler.</p>
-        <h2>1. Kullanım ve Üçüncü Taraf Hizmetleri</h2>
-        <p>Uygulama ücretsizdir ve reklam göstermek için Google AdMob gibi üçüncü taraf hizmetleri kullanır. Bu hizmetlerin kendi gizlilik politikaları bulunur.</p>
-        <h2>2. Fikri Mülkiyet ve Sorumluluk</h2>
-        <p>Uygulamanın tasarımı ve kodları MZF Digital'e aittir. Uygulama "olduğu gibi" sunulur; namaz vakitleri veya verilerdeki olası anlık sapmalardan MZF Digital sorumlu tutulamaz.</p>
-        <h2>3. İletişim</h2>
-        <p>E-posta: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Son güncelleme: 17 Aralık 2026</p>
+        <p>Bu şartlar, Muzaffer Özdemir (MZF Digital) tarafından geliştirilen "Zikirmatik &amp; Namaz Vakitleri" uygulamasını kullanımınızı düzenler. Uygulamayı kullanarak bu şartları kabul etmiş olursunuz.</p>
+        <h2>1. Kullanım</h2>
+        <ul>
+            <li>Uygulamayı kişisel amaçla ücretsiz kullanabilirsiniz. Üyelik gerekmez.</li>
+            <li>Uygulamayı izinsiz kopyalayıp dağıtamaz, satın alma veya güvenlik kontrollerini aşmaya çalışamazsınız.</li>
+        </ul>
+        <h2>2. Reklamlar ve ödüller</h2>
+        <ul>
+            <li>Ücretsiz sürümde Google AdMob reklamları gösterilir. Reklamların içeriğini reklam verenler belirler.</li>
+            <li>Bazı tema, ses, halka ve özel zikir alanları, isterseniz izleyeceğiniz ödüllü bir reklamla açılabilir. Ödül için reklamı sonuna kadar izlemeniz gerekir. Her an gösterilecek reklam bulunmayabilir.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro; reklamları kaldırır, sınırsız özel zikir eklemenizi sağlar ve özel ses, tema ve halkaları açar.</li>
+            <li>Aylık ve yıllık abonelik ile tek ödemeli ömür boyu erişim seçenekleri vardır. Geçerli fiyat, satın almadan önce Google Play ekranında gösterilir.</li>
+            <li>Abonelikler, siz iptal edene kadar her dönem sonunda otomatik yenilenir ve ücreti Google Play hesabınızdan alınır.</li>
+            <li>Ücretsiz deneme sunuluyorsa, süre bitmeden iptal etmediğinizde seçtiğiniz planın ücreti alınır. Denemeye uygunluğu Google Play belirler.</li>
+            <li>Ömür boyu erişim bir kez ödenir ve yenilenmez. Uygulama sunulduğu sürece geçerlidir.</li>
+            <li>Cihaz değiştirdiğinizde, aynı Google hesabıyla satın alımınızı geri yükleyebilirsiniz.</li>
+        </ul>
+        <h2>4. İptal ve iade</h2>
+        <ul>
+            <li>Aboneliğinizi Google Play &gt; Ödemeler ve abonelikler bölümünden istediğiniz zaman iptal edebilirsiniz. Pro, ödediğiniz dönemin sonuna kadar açık kalır. Uygulamayı silmek aboneliği iptal etmez.</li>
+            <li>İadeler Google Play'in iade kurallarına göre yapılır. Yasal tüketici haklarınız saklıdır. İade edilen satın alımlarda Pro kapanır.</li>
+        </ul>
+        <h2>5. Namaz vakitleri ve kıble</h2>
+        <ul>
+            <li>Vakitler konuma ve hesaplama yöntemine göre değişebilir ve birkaç dakika sapabilir. Farklılık görürseniz yerel resmî dinî kurumunuzun vakitlerini esas alın.</li>
+            <li>Kıble yönü cihazınızın sensörlerine bağlıdır; metal ve mıknatıslar sapmaya yol açabilir.</li>
+            <li>Bildirimler, telefonunuzun pil tasarrufu ve izin ayarları nedeniyle gecikebilir veya gelmeyebilir.</li>
+        </ul>
+        <h2>6. Dinî içerik</h2>
+        <p>Sure, dua, meal ve diğer metinler bilgilendirme amaçlıdır; fetva yerine geçmez. Bir hata görürseniz lütfen bize bildirin.</p>
+        <h2>7. Verileriniz</h2>
+        <ul>
+            <li>Kayıtlarınız cihazınızda tutulur. Uygulamayı silmeden veya telefon değiştirmeden önce yedek almak sizin sorumluluğunuzdadır.</li>
+            <li>Verilerin nasıl kullanıldığı <a href="privacy-policy.html">Gizlilik Politikası</a> sayfasında açıklanır.</li>
+        </ul>
+        <h2>8. Fikri mülkiyet</h2>
+        <p>Uygulamanın özgün tasarımı ve kodu MZF Digital'e aittir. Üçüncü taraflara ait veya kamu malı içerikler (örneğin sure kayıtları) bunun dışındadır ve kendi lisanslarına tabidir.</p>
+        <h2>9. Sorumluluk</h2>
+        <p>Uygulama "olduğu gibi" sunulur; kesintisiz veya hatasız çalışacağı garanti edilmez. Yasaların izin verdiği ölçüde, vakit sapmaları, kaçan bildirimler, veri kaybı veya üçüncü taraf hizmetlerdeki kesintilerden MZF Digital sorumlu değildir. Yasayla tanınan ve kaldırılamayan haklarınız saklıdır.</p>
+        <h2>10. Değişiklikler</h2>
+        <p>Uygulama ve bu şartlar zamanla değişebilir. Güncel şartlar ve tarihi bu sayfada yayımlanır.</p>
+        <h2>11. İletişim</h2>
+        <p>E-posta: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 2. İNGİLİZCE -->
-    <div id="en" class="content-section">
+    <div id="en" lang="en" class="content-section">
         <h1>Terms of Service</h1>
-        <p><strong>Last Updated:</strong> November 7, 2026</p>
-        <p>These terms govern your use of the "Zikirmatik & Namaz Vakitleri" application developed by MZF Digital.</p>
-        <h2>1. Usage and Third-Party Services</h2>
-        <p>The app is free and uses third-party services like Google AdMob for advertising. These services have their own privacy policies.</p>
-        <h2>2. Intellectual Property & Liability</h2>
-        <p>All design and code belong to MZF Digital. The app is provided "as is"; MZF Digital is not liable for any discrepancies in prayer times or data.</p>
-        <h2>3. Contact</h2>
-        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Last updated: 17 December 2026</p>
+        <p>These terms govern your use of the "Zikirmatik &amp; Namaz Vakitleri" app, developed by Muzaffer Özdemir (MZF Digital). By using the app, you accept these terms.</p>
+        <h2>1. Use of the app</h2>
+        <ul>
+            <li>You may use the app free of charge for personal purposes. No account is needed.</li>
+            <li>You may not copy and distribute the app without permission or try to bypass its purchase or security checks.</li>
+        </ul>
+        <h2>2. Ads and rewards</h2>
+        <ul>
+            <li>The free version shows Google AdMob ads. Advertisers decide the content of the ads.</li>
+            <li>Some themes, sounds, rings and custom dhikr slots can be unlocked with a rewarded ad, if you choose to watch one. You must watch the ad to the end to get the reward. An ad may not always be available.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro removes ads, lets you add unlimited custom dhikrs and unlocks the special sounds, themes and rings.</li>
+            <li>Monthly and yearly subscriptions and a one-time lifetime purchase are offered. The current price is shown on the Google Play screen before you buy.</li>
+            <li>Subscriptions renew automatically at the end of each period until you cancel, and are charged to your Google Play account.</li>
+            <li>If a free trial is offered and you do not cancel before it ends, you are charged for the plan you chose. Google Play decides whether you are eligible for a trial.</li>
+            <li>Lifetime access is paid once and does not renew. It is valid for as long as the app is offered.</li>
+            <li>If you change devices, you can restore your purchase with the same Google account.</li>
+        </ul>
+        <h2>4. Cancellation and refunds</h2>
+        <ul>
+            <li>You can cancel your subscription at any time in Google Play &gt; Payments &amp; subscriptions. Pro stays active until the end of the period you paid for. Uninstalling the app does not cancel a subscription.</li>
+            <li>Refunds follow Google Play's refund rules. Your statutory consumer rights are not affected. Pro is turned off for refunded purchases.</li>
+        </ul>
+        <h2>5. Prayer times and Qibla</h2>
+        <ul>
+            <li>Times can vary with location and calculation method and may differ by a few minutes. If you notice a difference, follow the times of your local official religious authority.</li>
+            <li>The Qibla direction depends on your device's sensors; metal and magnets can cause errors.</li>
+            <li>Notifications may be late or may not arrive because of your phone's battery saving and permission settings.</li>
+        </ul>
+        <h2>6. Religious content</h2>
+        <p>Surahs, prayers, translations and other texts are provided for information and do not replace a religious ruling (fatwa). Please tell us if you notice a mistake.</p>
+        <h2>7. Your data</h2>
+        <ul>
+            <li>Your records are kept on your device. You are responsible for making a backup before you uninstall the app or change phones.</li>
+            <li>How data is used is explained in the <a href="privacy-policy.html">Privacy Policy</a>.</li>
+        </ul>
+        <h2>8. Intellectual property</h2>
+        <p>The app's original design and code belong to MZF Digital. Third-party or public domain content, such as the surah recordings, is excluded and is subject to its own license.</p>
+        <h2>9. Liability</h2>
+        <p>The app is provided "as is", with no guarantee that it will work without interruption or error. To the extent permitted by law, MZF Digital is not liable for differences in prayer times, missed notifications, data loss or outages of third-party services. Rights that the law gives you and that cannot be excluded are not affected.</p>
+        <h2>10. Changes</h2>
+        <p>The app and these terms may change over time. The current terms and their date are published on this page.</p>
+        <h2>11. Contact</h2>
+        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 3. ALMANCA -->
-    <div id="de" class="content-section">
+    <div id="de" lang="de" class="content-section">
         <h1>Nutzungsbedingungen</h1>
-        <p><strong>Zuletzt aktualisiert:</strong> 7. November 2026</p>
-        <p>Diese Bedingungen regeln Ihre Nutzung der App "Zikirmatik & Namaz Vakitleri" von MZF Digital.</p>
-        <h2>1. Nutzung und Drittanbieter-Dienste</h2>
-        <p>Die App ist kostenlos und nutzt Dienste wie Google AdMob für Werbung, die eigene Datenschutzrichtlinien haben.</p>
-        <h2>2. Geistiges Eigentum & Haftung</h2>
-        <p>Design und Code gehören MZF Digital. Die App wird "wie besehen" bereitgestellt; MZF Digital haftet nicht für Abweichungen bei Gebetszeiten.</p>
-        <h2>3. Kontakt</h2>
-        <p>E-Mail: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Letzte Aktualisierung: 17. Dezember 2026</p>
+        <p>Diese Bedingungen regeln Ihre Nutzung der App „Zikirmatik &amp; Namaz Vakitleri“ von Muzaffer Özdemir (MZF Digital). Mit der Nutzung der App akzeptieren Sie diese Bedingungen.</p>
+        <h2>1. Nutzung</h2>
+        <ul>
+            <li>Sie dürfen die App kostenlos für persönliche Zwecke nutzen. Ein Konto ist nicht nötig.</li>
+            <li>Sie dürfen die App nicht ohne Erlaubnis kopieren und verbreiten und nicht versuchen, Kauf- oder Sicherheitsprüfungen zu umgehen.</li>
+        </ul>
+        <h2>2. Werbung und Belohnungen</h2>
+        <ul>
+            <li>Die kostenlose Version zeigt Werbung von Google AdMob. Über den Inhalt der Anzeigen entscheiden die Werbetreibenden.</li>
+            <li>Einige Designs, Töne, Ringe und Plätze für eigene Dhikrs lassen sich mit einer freiwilligen Belohnungsanzeige freischalten. Dafür müssen Sie die Anzeige bis zum Ende ansehen. Es ist nicht immer eine Anzeige verfügbar.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro entfernt die Werbung, erlaubt unbegrenzt viele eigene Dhikrs und schaltet die besonderen Töne, Designs und Ringe frei.</li>
+            <li>Es gibt Monats- und Jahresabonnements sowie einen einmaligen Kauf für lebenslangen Zugang. Der aktuelle Preis wird vor dem Kauf bei Google Play angezeigt.</li>
+            <li>Abonnements verlängern sich am Ende jedes Zeitraums automatisch, bis Sie kündigen, und werden über Ihr Google-Play-Konto abgerechnet.</li>
+            <li>Wird eine kostenlose Testphase angeboten und kündigen Sie nicht vor deren Ende, wird der gewählte Tarif berechnet. Ob Sie die Testphase nutzen können, entscheidet Google Play.</li>
+            <li>Der lebenslange Zugang wird einmal bezahlt und nicht verlängert. Er gilt, solange die App angeboten wird.</li>
+            <li>Bei einem Gerätewechsel können Sie Ihren Kauf mit demselben Google-Konto wiederherstellen.</li>
+        </ul>
+        <h2>4. Kündigung und Erstattung</h2>
+        <ul>
+            <li>Sie können Ihr Abonnement jederzeit unter Google Play &gt; Zahlungen und Abos kündigen. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv. Das Deinstallieren der App kündigt das Abonnement nicht.</li>
+            <li>Erstattungen richten sich nach den Regeln von Google Play. Ihre gesetzlichen Verbraucherrechte bleiben unberührt. Bei erstatteten Käufen wird Pro deaktiviert.</li>
+        </ul>
+        <h2>5. Gebetszeiten und Qibla</h2>
+        <ul>
+            <li>Die Zeiten können je nach Ort und Berechnungsmethode um einige Minuten abweichen. Richten Sie sich bei Unterschieden nach den Zeiten Ihrer örtlichen offiziellen religiösen Einrichtung.</li>
+            <li>Die Qibla-Richtung hängt von den Sensoren Ihres Geräts ab; Metall und Magnete können sie verfälschen.</li>
+            <li>Benachrichtigungen können wegen Energiespar- und Berechtigungseinstellungen verspätet oder gar nicht ankommen.</li>
+        </ul>
+        <h2>6. Religiöse Inhalte</h2>
+        <p>Suren, Gebete, Übersetzungen und andere Texte dienen der Information und ersetzen kein religiöses Gutachten (Fatwa). Bitte melden Sie uns Fehler.</p>
+        <h2>7. Ihre Daten</h2>
+        <ul>
+            <li>Ihre Einträge werden auf Ihrem Gerät gespeichert. Für eine Sicherung vor dem Deinstallieren oder einem Gerätewechsel sind Sie selbst verantwortlich.</li>
+            <li>Wie Daten verwendet werden, steht hier: <a href="privacy-policy.html">Datenschutzerklärung</a>.</li>
+        </ul>
+        <h2>8. Geistiges Eigentum</h2>
+        <p>Das eigene Design und der Code der App gehören MZF Digital. Ausgenommen sind Inhalte Dritter oder gemeinfreie Inhalte wie die Suren-Aufnahmen; für sie gelten eigene Lizenzen.</p>
+        <h2>9. Haftung</h2>
+        <p>Die App wird „wie besehen“ bereitgestellt, ohne Garantie für einen unterbrechungs- oder fehlerfreien Betrieb. Soweit gesetzlich zulässig, haftet MZF Digital nicht für abweichende Gebetszeiten, ausgebliebene Benachrichtigungen, Datenverlust oder Ausfälle von Drittanbieter-Diensten. Zwingende gesetzliche Rechte bleiben unberührt.</p>
+        <h2>10. Änderungen</h2>
+        <p>Die App und diese Bedingungen können sich ändern. Die aktuelle Fassung und ihr Datum werden auf dieser Seite veröffentlicht.</p>
+        <h2>11. Kontakt</h2>
+        <p>E-Mail: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 4. RUSÇA -->
-    <div id="ru" class="content-section">
+    <div id="ru" lang="ru" class="content-section">
         <h1>Условия использования</h1>
-        <p><strong>Последнее обновление:</strong> 7 ноября 2026 г.</p>
-        <p>Эти условия регулируют использование вами приложения «Zikirmatik & Namaz Vakitleri», разработанного MZF Digital.</p>
-        <h2>1. Использование и сторонние сервисы</h2>
-        <p>Приложение бесплатно и использует сервисы (Google AdMob) для рекламы. У них есть свои политики конфиденциальности.</p>
-        <h2>2. Интеллектуальная собственность и ответственность</h2>
-        <p>Дизайн и код принадлежат MZF Digital. Приложение предоставляется «как есть»; мы не несем ответственности за неточности во времени молитв.</p>
-        <h2>3. Контакты</h2>
-        <p>Электронная почта: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Последнее обновление: 17 декабря 2026 г.</p>
+        <p>Эти условия регулируют использование приложения «Zikirmatik &amp; Namaz Vakitleri», разработчик — Muzaffer Özdemir (MZF Digital). Используя приложение, вы принимаете эти условия.</p>
+        <h2>1. Использование</h2>
+        <ul>
+            <li>Вы можете бесплатно использовать приложение в личных целях. Учётная запись не нужна.</li>
+            <li>Нельзя копировать и распространять приложение без разрешения, а также пытаться обойти проверку покупок или защиту.</li>
+        </ul>
+        <h2>2. Реклама и награды</h2>
+        <ul>
+            <li>В бесплатной версии показывается реклама Google AdMob. Содержание рекламы определяют рекламодатели.</li>
+            <li>Некоторые темы, звуки, кольца и места для собственных зикров можно открыть, посмотрев по желанию рекламу с наградой. Чтобы получить награду, досмотрите рекламу до конца. Реклама доступна не всегда.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro убирает рекламу, позволяет добавлять неограниченное число собственных зикров и открывает особые звуки, темы и кольца.</li>
+            <li>Доступны подписка на месяц или год и разовая покупка бессрочного доступа. Текущая цена показывается в Google Play перед покупкой.</li>
+            <li>Подписка автоматически продлевается в конце каждого периода, пока вы её не отмените; оплата списывается через ваш аккаунт Google Play.</li>
+            <li>Если предлагается бесплатный пробный период и вы не отмените его до окончания, будет списана стоимость выбранного плана. Доступность пробного периода определяет Google Play.</li>
+            <li>Бессрочный доступ оплачивается один раз и не продлевается. Он действует, пока приложение предоставляется.</li>
+            <li>При смене устройства покупку можно восстановить с тем же аккаунтом Google.</li>
+        </ul>
+        <h2>4. Отмена и возврат</h2>
+        <ul>
+            <li>Отменить подписку можно в любой момент: Google Play &gt; Платежи и подписки. Pro действует до конца оплаченного периода. Удаление приложения не отменяет подписку.</li>
+            <li>Возврат средств выполняется по правилам Google Play. Ваши законные права потребителя сохраняются. После возврата средств Pro отключается.</li>
+        </ul>
+        <h2>5. Время намаза и Кибла</h2>
+        <ul>
+            <li>Время зависит от места и метода расчёта и может отличаться на несколько минут. При расхождении следуйте расписанию местной официальной религиозной организации.</li>
+            <li>Направление на Киблу зависит от датчиков устройства; металл и магниты могут вызвать отклонение.</li>
+            <li>Уведомления могут опаздывать или не приходить из-за настроек энергосбережения и разрешений телефона.</li>
+        </ul>
+        <h2>6. Религиозные материалы</h2>
+        <p>Суры, дуа, переводы и другие тексты приведены для информации и не заменяют религиозное заключение (фетву). Если вы заметили ошибку, сообщите нам.</p>
+        <h2>7. Ваши данные</h2>
+        <ul>
+            <li>Ваши записи хранятся на устройстве. Вы сами отвечаете за создание резервной копии перед удалением приложения или сменой телефона.</li>
+            <li>Об использовании данных читайте здесь: <a href="privacy-policy.html">Политика конфиденциальности</a>.</li>
+        </ul>
+        <h2>8. Интеллектуальная собственность</h2>
+        <p>Оригинальный дизайн и код приложения принадлежат MZF Digital. Это не относится к материалам третьих лиц и общественного достояния, например к записям сур: на них действуют собственные лицензии.</p>
+        <h2>9. Ответственность</h2>
+        <p>Приложение предоставляется «как есть», без гарантии бесперебойной и безошибочной работы. В пределах, допускаемых законом, MZF Digital не отвечает за расхождения во времени намаза, пропущенные уведомления, потерю данных и сбои сторонних сервисов. Ваши права, которые по закону нельзя ограничить, сохраняются.</p>
+        <h2>10. Изменения</h2>
+        <p>Приложение и эти условия могут меняться. Актуальная версия и её дата публикуются на этой странице.</p>
+        <h2>11. Контакты</h2>
+        <p>Эл. почта: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 5. ARAPÇA (RTL) -->
-    <div id="ar" class="content-section rtl">
+    <div id="ar" lang="ar" class="content-section rtl">
         <h1>شروط الخدمة</h1>
-        <p><strong>آخر تحديث:</strong> 7 نوفمبر 2026</p>
-        <p>تحكم هذه الشروط استخدامك لتطبيق "Zikirmatik & Namaz Vakitleri" الذي طورته MZF Digital.</p>
-        <h2>1. الاستخدام وخدمات الطرف الثالث</h2>
-        <p>التطبيق مجاني ويستخدم خدمات مثل Google AdMob للإعلانات. هذه الخدمات لها سياسات الخصوصية الخاصة بها.</p>
-        <h2>2. الملكية الفكرية والمسؤولية</h2>
-        <p>جميع التصاميم والأكواد ملك لـ MZF Digital. يُقدم التطبيق "كما هو"؛ ولا نتحمل أي مسؤولية عن أي تفاوت في أوقات الصلاة.</p>
-        <h2>3. اتصل بنا</h2>
-        <p>البريد الإلكتروني: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">آخر تحديث: 17 ديسمبر 2026</p>
+        <p>تنظّم هذه الشروط استخدامك لتطبيق "Zikirmatik &amp; Namaz Vakitleri" الذي طوّره Muzaffer Özdemir (MZF Digital). باستخدامك التطبيق فإنك تقبل هذه الشروط.</p>
+        <h2>1. الاستخدام</h2>
+        <ul>
+            <li>يمكنك استخدام التطبيق مجانًا لأغراض شخصية، ولا يلزم إنشاء حساب.</li>
+            <li>لا يجوز نسخ التطبيق وتوزيعه دون إذن، ولا محاولة تجاوز التحقق من الشراء أو الحماية.</li>
+        </ul>
+        <h2>2. الإعلانات والمكافآت</h2>
+        <ul>
+            <li>تعرض النسخة المجانية إعلانات Google AdMob، ويحدد المعلنون محتواها.</li>
+            <li>يمكن فتح بعض السمات والأصوات والحلقات وخانات الأذكار الخاصة بمشاهدة إعلان بمكافأة إن رغبت. يجب مشاهدة الإعلان حتى نهايته للحصول على المكافأة، وقد لا يتوفر إعلان دائمًا.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>يزيل Pro الإعلانات، ويتيح إضافة عدد غير محدود من الأذكار الخاصة، ويفتح الأصوات والسمات والحلقات الخاصة.</li>
+            <li>تتوفر اشتراكات شهرية وسنوية وشراء لمرة واحدة للوصول مدى الحياة. يظهر السعر الحالي في شاشة Google Play قبل الشراء.</li>
+            <li>تتجدد الاشتراكات تلقائيًا في نهاية كل فترة حتى تلغيها، ويُخصم المبلغ من حسابك في Google Play.</li>
+            <li>إذا عُرضت فترة تجريبية مجانية ولم تُلغها قبل انتهائها، يُخصم سعر الخطة التي اخترتها. تحدد Google Play أهليتك للفترة التجريبية.</li>
+            <li>يُدفع ثمن الوصول مدى الحياة مرة واحدة ولا يتجدد، ويبقى ساريًا ما دام التطبيق متاحًا.</li>
+            <li>عند تغيير الجهاز يمكنك استعادة الشراء بحساب Google نفسه.</li>
+        </ul>
+        <h2>4. الإلغاء والاسترداد</h2>
+        <ul>
+            <li>يمكنك إلغاء اشتراكك في أي وقت من قسم المدفوعات والاشتراكات في Google Play. يبقى Pro فعّالًا حتى نهاية الفترة المدفوعة. حذف التطبيق لا يلغي الاشتراك.</li>
+            <li>تُردّ المبالغ وفق قواعد Google Play، ولا تتأثر حقوقك القانونية كمستهلك. يتوقف Pro عند استرداد ثمن الشراء.</li>
+        </ul>
+        <h2>5. مواقيت الصلاة والقبلة</h2>
+        <ul>
+            <li>قد تختلف المواقيت بضع دقائق بحسب الموقع وطريقة الحساب. عند وجود اختلاف اعتمد مواقيت الجهة الدينية الرسمية في منطقتك.</li>
+            <li>يعتمد اتجاه القبلة على مستشعرات جهازك، وقد تسبب المعادن والمغناطيس انحرافًا.</li>
+            <li>قد تتأخر الإشعارات أو لا تصل بسبب إعدادات توفير البطارية والأذونات في هاتفك.</li>
+        </ul>
+        <h2>6. المحتوى الديني</h2>
+        <p>السور والأدعية والترجمات والنصوص الأخرى مقدمة للمعلومات ولا تغني عن الفتوى. يُرجى إبلاغنا إذا لاحظت خطأ.</p>
+        <h2>7. بياناتك</h2>
+        <ul>
+            <li>تُحفظ سجلاتك على جهازك. أنت مسؤول عن إنشاء نسخة احتياطية قبل حذف التطبيق أو تغيير الهاتف.</li>
+            <li>لمعرفة كيفية استخدام البيانات راجع <a href="privacy-policy.html">سياسة الخصوصية</a>.</li>
+        </ul>
+        <h2>8. الملكية الفكرية</h2>
+        <p>التصميم الأصلي للتطبيق وشفرته ملك لـ MZF Digital. يُستثنى من ذلك محتوى الأطراف الثالثة أو الملك العام، مثل تسجيلات السور، ويخضع لتراخيصه الخاصة.</p>
+        <h2>9. المسؤولية</h2>
+        <p>يُقدَّم التطبيق "كما هو" دون ضمان عمله بلا انقطاع أو أخطاء. في حدود ما يسمح به القانون، لا تتحمل MZF Digital مسؤولية اختلاف المواقيت أو فوات الإشعارات أو فقدان البيانات أو انقطاع خدمات الأطراف الثالثة. ولا تتأثر حقوقك القانونية التي لا يجوز استبعادها.</p>
+        <h2>10. التغييرات</h2>
+        <p>قد يتغير التطبيق وهذه الشروط مع الوقت. تُنشر الشروط الحالية وتاريخها في هذه الصفحة.</p>
+        <h2>11. اتصل بنا</h2>
+        <p>البريد الإلكتروني: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 6. URDUCA (RTL) -->
-    <div id="ur" class="content-section rtl">
+    <div id="ur" lang="ur" class="content-section rtl">
         <h1>سروس کی شرائط</h1>
-        <p><strong>آخری اپ ڈیٹ:</strong> 7 نومبر 2026</p>
-        <p>یہ شرائط MZF Digital کی تیار کردہ ایپ "Zikirmatik & Namaz Vakitleri" کے استعمال کو کنٹرول کرتی ہیں۔</p>
-        <h2>1. استعمال اور فریق ثالث کی خدمات</h2>
-        <p>ایپ مفت ہے اور اشتہارات کے لیے Google AdMob کا استعمال کرتی ہے۔ ان کی اپنی پرائیویسی پالیسیاں ہیں۔</p>
-        <h2>2. دانشورانہ املاک اور ذمہ داری</h2>
-        <p>تمام ڈیزائن اور کوڈ MZF Digital کی ملکیت ہیں۔ ہم نماز کے اوقات میں کسی بھی تضاد کے ذمہ دار نہیں ہیں۔</p>
-        <h2>3. رابطہ کریں</h2>
-        <p>ای میل: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">آخری تازہ کاری: 17 دسمبر 2026</p>
+        <p>یہ شرائط Muzaffer Özdemir (MZF Digital) کی تیار کردہ ایپ "Zikirmatik &amp; Namaz Vakitleri" کے استعمال پر لاگو ہوتی ہیں۔ ایپ استعمال کر کے آپ یہ شرائط قبول کرتے ہیں۔</p>
+        <h2>1. استعمال</h2>
+        <ul>
+            <li>آپ ذاتی مقصد کے لیے ایپ مفت استعمال کر سکتے ہیں۔ اکاؤنٹ کی ضرورت نہیں۔</li>
+            <li>آپ اجازت کے بغیر ایپ کو نقل کر کے تقسیم نہیں کر سکتے اور خریداری یا حفاظتی جانچ سے بچنے کی کوشش نہیں کر سکتے۔</li>
+        </ul>
+        <h2>2. اشتہارات اور انعامات</h2>
+        <ul>
+            <li>مفت ورژن میں Google AdMob کے اشتہارات دکھائے جاتے ہیں۔ ان کا مواد اشتہار دینے والے طے کرتے ہیں۔</li>
+            <li>کچھ تھیمز، آوازیں، حلقے اور ذاتی ذکر کی جگہیں آپ کی مرضی سے انعامی اشتہار دیکھ کر کھل سکتی ہیں۔ انعام کے لیے اشتہار آخر تک دیکھنا ضروری ہے۔ اشتہار ہر وقت دستیاب نہیں ہوتا۔</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro اشتہارات ہٹاتا ہے، لامحدود ذاتی ذکر شامل کرنے دیتا ہے اور خاص آوازیں، تھیمز اور حلقے کھولتا ہے۔</li>
+            <li>ماہانہ اور سالانہ سبسکرپشن اور ایک بار کی ادائیگی پر تاحیات رسائی دستیاب ہے۔ موجودہ قیمت خریدنے سے پہلے Google Play کی اسکرین پر دکھائی جاتی ہے۔</li>
+            <li>سبسکرپشن آپ کے منسوخ کرنے تک ہر مدت کے آخر میں خود بخود تجدید ہوتی ہے اور رقم آپ کے Google Play اکاؤنٹ سے لی جاتی ہے۔</li>
+            <li>اگر مفت آزمائش دی جائے اور آپ اس کے ختم ہونے سے پہلے منسوخ نہ کریں تو منتخب پلان کی قیمت لی جاتی ہے۔ آزمائش کی اہلیت Google Play طے کرتا ہے۔</li>
+            <li>تاحیات رسائی کی ادائیگی ایک بار ہوتی ہے اور تجدید نہیں ہوتی۔ یہ اس وقت تک درست ہے جب تک ایپ فراہم کی جاتی ہے۔</li>
+            <li>آلہ بدلنے پر آپ اسی Google اکاؤنٹ سے اپنی خریداری بحال کر سکتے ہیں۔</li>
+        </ul>
+        <h2>4. منسوخی اور رقم کی واپسی</h2>
+        <ul>
+            <li>آپ Google Play کے ادائیگیوں اور سبسکرپشنز والے حصے سے کسی بھی وقت سبسکرپشن منسوخ کر سکتے ہیں۔ Pro ادا شدہ مدت کے آخر تک فعال رہتا ہے۔ ایپ ہٹانے سے سبسکرپشن منسوخ نہیں ہوتی۔</li>
+            <li>رقم کی واپسی Google Play کے قواعد کے مطابق ہوتی ہے۔ صارف کے طور پر آپ کے قانونی حقوق برقرار رہتے ہیں۔ رقم واپس ہونے پر Pro بند ہو جاتا ہے۔</li>
+        </ul>
+        <h2>5. نماز کے اوقات اور قبلہ</h2>
+        <ul>
+            <li>اوقات مقام اور حساب کے طریقے کے مطابق چند منٹ مختلف ہو سکتے ہیں۔ فرق نظر آئے تو اپنے مقامی سرکاری دینی ادارے کے اوقات پر عمل کریں۔</li>
+            <li>قبلہ کی سمت آپ کے آلے کے سینسر پر منحصر ہے؛ دھات اور مقناطیس سے فرق آ سکتا ہے۔</li>
+            <li>فون کی بیٹری بچت اور اجازت کی ترتیبات کی وجہ سے اطلاعات دیر سے آ سکتی ہیں یا نہیں بھی آ سکتیں۔</li>
+        </ul>
+        <h2>6. دینی مواد</h2>
+        <p>سورتیں، دعائیں، تراجم اور دیگر متن معلومات کے لیے ہیں اور فتویٰ کا متبادل نہیں۔ کوئی غلطی نظر آئے تو ہمیں بتائیں۔</p>
+        <h2>7. آپ کا ڈیٹا</h2>
+        <ul>
+            <li>آپ کے ریکارڈ آپ کے آلے پر محفوظ ہوتے ہیں۔ ایپ ہٹانے یا فون بدلنے سے پہلے بیک اپ لینا آپ کی ذمہ داری ہے۔</li>
+            <li>ڈیٹا کے استعمال کی تفصیل یہاں ہے: <a href="privacy-policy.html">رازداری کی پالیسی</a>۔</li>
+        </ul>
+        <h2>8. دانشورانہ املاک</h2>
+        <p>ایپ کا اصل ڈیزائن اور کوڈ MZF Digital کی ملکیت ہے۔ فریق ثالث یا عوامی ملکیت کا مواد، جیسے سورتوں کی ریکارڈنگ، اس میں شامل نہیں اور اپنے لائسنس کے تابع ہے۔</p>
+        <h2>9. ذمہ داری</h2>
+        <p>ایپ "جیسی ہے" کی بنیاد پر فراہم کی جاتی ہے اور بلا تعطل یا بے خطا کام کرنے کی ضمانت نہیں۔ قانون کی اجازت کی حد تک MZF Digital اوقات کے فرق، رہ جانے والی اطلاعات، ڈیٹا کے ضیاع یا فریق ثالث کی خدمات کی بندش کا ذمہ دار نہیں۔ آپ کے وہ قانونی حقوق برقرار رہتے ہیں جنہیں ختم نہیں کیا جا سکتا۔</p>
+        <h2>10. تبدیلیاں</h2>
+        <p>ایپ اور یہ شرائط وقت کے ساتھ بدل سکتی ہیں۔ تازہ شرائط اور ان کی تاریخ اسی صفحے پر شائع ہوتی ہے۔</p>
+        <h2>11. رابطہ کریں</h2>
+        <p>ای میل: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 7. FRANSIZCA -->
-    <div id="fr" class="content-section">
+    <div id="fr" lang="fr" class="content-section">
         <h1>Conditions d'utilisation</h1>
-        <p><strong>Dernière mise à jour:</strong> 7 novembre 2026</p>
-        <p>Ces conditions régissent votre utilisation de l'application "Zikirmatik & Namaz Vakitleri" développée par MZF Digital.</p>
-        <h2>1. Utilisation et services tiers</h2>
-        <p>L'application est gratuite et utilise des services comme Google AdMob pour la publicité. Ces services ont leurs propres politiques de confidentialité.</p>
-        <h2>2. Propriété intellectuelle et responsabilité</h2>
-        <p>La conception et le code appartiennent à MZF Digital. L'application est fournie "telle quelle" ; nous déclinons toute responsabilité quant à l'exactitude des heures de prière.</p>
-        <h2>3. Contact</h2>
-        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Dernière mise à jour : 17 décembre 2026</p>
+        <p>Ces conditions régissent votre utilisation de l'application « Zikirmatik &amp; Namaz Vakitleri », développée par Muzaffer Özdemir (MZF Digital). En utilisant l'application, vous acceptez ces conditions.</p>
+        <h2>1. Utilisation</h2>
+        <ul>
+            <li>Vous pouvez utiliser l'application gratuitement à des fins personnelles. Aucun compte n'est nécessaire.</li>
+            <li>Vous ne pouvez pas copier et distribuer l'application sans autorisation, ni tenter de contourner les contrôles d'achat ou de sécurité.</li>
+        </ul>
+        <h2>2. Publicités et récompenses</h2>
+        <ul>
+            <li>La version gratuite affiche des publicités Google AdMob. Leur contenu est choisi par les annonceurs.</li>
+            <li>Certains thèmes, sons, anneaux et emplacements de dhikr personnel peuvent être débloqués en regardant, si vous le souhaitez, une publicité avec récompense. Vous devez la regarder jusqu'à la fin. Une publicité n'est pas toujours disponible.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro supprime les publicités, permet d'ajouter un nombre illimité de dhikrs personnels et débloque les sons, thèmes et anneaux spéciaux.</li>
+            <li>Des abonnements mensuel et annuel ainsi qu'un achat unique pour un accès à vie sont proposés. Le prix en vigueur est affiché par Google Play avant l'achat.</li>
+            <li>Les abonnements se renouvellent automatiquement à la fin de chaque période jusqu'à leur résiliation et sont débités via votre compte Google Play.</li>
+            <li>Si un essai gratuit est proposé et que vous ne l'annulez pas avant la fin, le prix de la formule choisie est débité. Google Play détermine si vous pouvez en bénéficier.</li>
+            <li>L'accès à vie est payé une seule fois et ne se renouvelle pas. Il est valable tant que l'application est proposée.</li>
+            <li>Si vous changez d'appareil, vous pouvez restaurer votre achat avec le même compte Google.</li>
+        </ul>
+        <h2>4. Résiliation et remboursement</h2>
+        <ul>
+            <li>Vous pouvez résilier votre abonnement à tout moment dans Google Play &gt; Paiements et abonnements. Pro reste actif jusqu'à la fin de la période payée. Désinstaller l'application ne résilie pas l'abonnement.</li>
+            <li>Les remboursements suivent les règles de Google Play. Vos droits légaux de consommateur ne sont pas affectés. Pro est désactivé pour les achats remboursés.</li>
+        </ul>
+        <h2>5. Heures de prière et Qibla</h2>
+        <ul>
+            <li>Les heures peuvent varier de quelques minutes selon le lieu et la méthode de calcul. En cas de différence, suivez les heures de votre autorité religieuse officielle locale.</li>
+            <li>La direction de la Qibla dépend des capteurs de votre appareil ; le métal et les aimants peuvent la fausser.</li>
+            <li>Les notifications peuvent arriver en retard ou ne pas arriver à cause des réglages d'économie de batterie et d'autorisations de votre téléphone.</li>
+        </ul>
+        <h2>6. Contenu religieux</h2>
+        <p>Les sourates, invocations, traductions et autres textes sont fournis à titre d'information et ne remplacent pas un avis religieux (fatwa). Merci de nous signaler toute erreur.</p>
+        <h2>7. Vos données</h2>
+        <ul>
+            <li>Vos enregistrements sont conservés sur votre appareil. Il vous appartient de faire une sauvegarde avant de désinstaller l'application ou de changer de téléphone.</li>
+            <li>L'utilisation des données est expliquée ici : <a href="privacy-policy.html">Politique de confidentialité</a>.</li>
+        </ul>
+        <h2>8. Propriété intellectuelle</h2>
+        <p>Le design original et le code de l'application appartiennent à MZF Digital. Les contenus de tiers ou du domaine public, comme les enregistrements des sourates, en sont exclus et relèvent de leurs propres licences.</p>
+        <h2>9. Responsabilité</h2>
+        <p>L'application est fournie « telle quelle », sans garantie de fonctionnement ininterrompu ou sans erreur. Dans les limites permises par la loi, MZF Digital n'est pas responsable des écarts d'heures de prière, des notifications manquées, des pertes de données ou des pannes de services tiers. Les droits que la loi vous accorde et qui ne peuvent être exclus ne sont pas affectés.</p>
+        <h2>10. Modifications</h2>
+        <p>L'application et ces conditions peuvent évoluer. La version en vigueur et sa date sont publiées sur cette page.</p>
+        <h2>11. Contact</h2>
+        <p>E-mail: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 
-    <!-- 8. ENDONEZCE -->
-    <div id="id" class="content-section">
+    <div id="id" lang="id" class="content-section">
         <h1>Ketentuan Layanan</h1>
-        <p><strong>Terakhir Diperbarui:</strong> 7 November 2026</p>
-        <p>Ketentuan ini mengatur penggunaan Anda atas aplikasi "Zikirmatik & Namaz Vakitleri" yang dikembangkan oleh MZF Digital.</p>
-        <h2>1. Penggunaan dan Layanan Pihak Ketiga</h2>
-        <p>Aplikasi ini gratis dan menggunakan layanan seperti Google AdMob untuk iklan yang memiliki kebijakan privasinya sendiri.</p>
-        <h2>2. Kekayaan Intelektual & Tanggung Jawab</h2>
-        <p>Desain dan kode adalah milik MZF Digital. Aplikasi ini disediakan "sebagaimana adanya"; kami tidak bertanggung jawab atas ketidaksesuaian waktu shalat.</p>
-        <h2>3. Kontak</h2>
-        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        <p class="updated">Terakhir diperbarui: 17 Desember 2026</p>
+        <p>Ketentuan ini mengatur penggunaan aplikasi "Zikirmatik &amp; Namaz Vakitleri" yang dikembangkan oleh Muzaffer Özdemir (MZF Digital). Dengan menggunakan aplikasi, Anda menyetujui ketentuan ini.</p>
+        <h2>1. Penggunaan</h2>
+        <ul>
+            <li>Anda dapat menggunakan aplikasi secara gratis untuk keperluan pribadi. Tidak perlu akun.</li>
+            <li>Anda tidak boleh menyalin dan menyebarkan aplikasi tanpa izin atau mencoba melewati pemeriksaan pembelian atau keamanan.</li>
+        </ul>
+        <h2>2. Iklan dan hadiah</h2>
+        <ul>
+            <li>Versi gratis menampilkan iklan Google AdMob. Isi iklan ditentukan oleh pengiklan.</li>
+            <li>Beberapa tema, suara, cincin, dan slot dzikir pribadi dapat dibuka dengan iklan berhadiah jika Anda memilih menontonnya. Iklan harus ditonton sampai selesai untuk mendapat hadiah. Iklan tidak selalu tersedia.</li>
+        </ul>
+        <h2>3. Zikirmatik Pro</h2>
+        <ul>
+            <li>Pro menghilangkan iklan, memungkinkan dzikir pribadi tanpa batas, serta membuka suara, tema, dan cincin khusus.</li>
+            <li>Tersedia langganan bulanan dan tahunan serta pembelian sekali bayar untuk akses seumur hidup. Harga yang berlaku ditampilkan di layar Google Play sebelum Anda membeli.</li>
+            <li>Langganan diperpanjang otomatis di akhir setiap periode sampai Anda membatalkannya dan ditagihkan ke akun Google Play Anda.</li>
+            <li>Jika uji coba gratis ditawarkan dan Anda tidak membatalkannya sebelum berakhir, biaya paket pilihan Anda akan ditagih. Kelayakan uji coba ditentukan oleh Google Play.</li>
+            <li>Akses seumur hidup dibayar sekali dan tidak diperpanjang. Akses berlaku selama aplikasi disediakan.</li>
+            <li>Jika berganti perangkat, Anda dapat memulihkan pembelian dengan akun Google yang sama.</li>
+        </ul>
+        <h2>4. Pembatalan dan pengembalian dana</h2>
+        <ul>
+            <li>Anda dapat membatalkan langganan kapan saja di Google Play &gt; Pembayaran &amp; langganan. Pro tetap aktif sampai akhir periode yang sudah dibayar. Mencopot aplikasi tidak membatalkan langganan.</li>
+            <li>Pengembalian dana mengikuti aturan Google Play. Hak konsumen Anda menurut hukum tetap berlaku. Pro dinonaktifkan untuk pembelian yang dananya dikembalikan.</li>
+        </ul>
+        <h2>5. Waktu sholat dan Kiblat</h2>
+        <ul>
+            <li>Waktu dapat berbeda beberapa menit menurut lokasi dan metode perhitungan. Jika ada perbedaan, ikuti waktu dari lembaga keagamaan resmi setempat.</li>
+            <li>Arah Kiblat bergantung pada sensor perangkat Anda; logam dan magnet dapat menyebabkan penyimpangan.</li>
+            <li>Notifikasi dapat terlambat atau tidak muncul karena pengaturan penghemat baterai dan izin di ponsel Anda.</li>
+        </ul>
+        <h2>6. Konten keagamaan</h2>
+        <p>Surah, doa, terjemahan, dan teks lainnya disediakan sebagai informasi dan tidak menggantikan fatwa. Beri tahu kami jika Anda menemukan kesalahan.</p>
+        <h2>7. Data Anda</h2>
+        <ul>
+            <li>Catatan Anda disimpan di perangkat. Anda bertanggung jawab membuat cadangan sebelum mencopot aplikasi atau berganti ponsel.</li>
+            <li>Penggunaan data dijelaskan dalam <a href="privacy-policy.html">Kebijakan Privasi</a>.</li>
+        </ul>
+        <h2>8. Kekayaan intelektual</h2>
+        <p>Desain asli dan kode aplikasi adalah milik MZF Digital. Konten pihak ketiga atau domain publik, seperti rekaman surah, tidak termasuk dan tunduk pada lisensinya sendiri.</p>
+        <h2>9. Tanggung jawab</h2>
+        <p>Aplikasi disediakan "sebagaimana adanya" tanpa jaminan bekerja tanpa gangguan atau kesalahan. Sejauh diizinkan hukum, MZF Digital tidak bertanggung jawab atas perbedaan waktu sholat, notifikasi yang terlewat, kehilangan data, atau gangguan layanan pihak ketiga. Hak Anda menurut hukum yang tidak dapat dikecualikan tetap berlaku.</p>
+        <h2>10. Perubahan</h2>
+        <p>Aplikasi dan ketentuan ini dapat berubah. Versi terbaru dan tanggalnya diterbitkan di halaman ini.</p>
+        <h2>11. Kontak</h2>
+        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
     </div>
 </div>
 
 <script>
     function changeLanguage() {
         var lang = document.getElementById("langSwitch").value;
-        var sections = document.querySelectorAll(".content-section");
-        sections.forEach(function(el) {
-            el.classList.remove("active");
+        document.querySelectorAll(".content-section").forEach(function(el) {
+            el.classList.toggle("active", el.id === lang);
         });
-        document.getElementById(lang).classList.add("active");
+        document.documentElement.lang = lang;
     }
+
+    // Sayfa telefonun diliyle açılır; desteklenmeyen dillerde İngilizce gösterilir
+    var select = document.getElementById("langSwitch");
+    var deviceLang = (navigator.language || "tr").slice(0, 2).toLowerCase();
+    if (deviceLang === "in") deviceLang = "id";
+    select.value = document.getElementById(deviceLang) ? deviceLang : "en";
+    changeLanguage();
 </script>
 
 </body>
