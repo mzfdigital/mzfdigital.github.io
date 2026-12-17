@@ -1,1 +1,540 @@
-Get-Content "$env:USERPROFILE\Desktop\NAMAZ VAKTİ\privacy-policy.html" -Raw -Encoding UTF8 | Set-Clipboard
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MZF Digital</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; background-color: #f9f9f9; color: #333; padding: 20px; margin: 0; }
+        .container { max-width: 800px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .lang-selector { text-align: right; margin-bottom: 20px; }
+        select { padding: 8px 12px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; background-color: #f8f9fa; }
+        .content-section { display: none; overflow-wrap: break-word; }
+        .content-section.active { display: block; }
+        .updated { color: #666; font-size: 14px; }
+        h1 { color: #2c3e50; font-size: 24px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 24px; font-size: 18px; }
+        ul { margin-top: 10px; margin-bottom: 15px; padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: #1f6fa8; }
+        .rtl { direction: rtl; text-align: right; }
+        .rtl ul { padding-right: 20px; padding-left: 0; }
+        @media (max-width: 480px) { body { padding: 8px; } .container { padding: 18px; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-selector">
+        <select id="langSwitch" aria-label="Dil / Language" onchange="changeLanguage()">
+            <option value="tr">🇹🇷 Türkçe</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="de">🇩🇪 Deutsch</option>
+            <option value="ru">🇷🇺 Русский</option>
+            <option value="ar">🇸🇦 العربية</option>
+            <option value="ur">🇵🇰 اردو</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="id">🇮🇩 Bahasa Indonesia</option>
+        </select>
+    </div>
+
+    <div id="tr" lang="tr" class="content-section active">
+        <h1>Gizlilik Politikası</h1>
+        <p class="updated">Son güncelleme: 17 Aralık 2026</p>
+        <p>Bu politika, Muzaffer Özdemir (MZF Digital) tarafından geliştirilen "Zikirmatik &amp; Namaz Vakitleri" Android uygulamasının hangi verileri, neden kullandığını açıklar. Uygulama ücretsizdir; reklam ve isteğe bağlı uygulama içi satın alma içerir. Üyelik gerekmez.</p>
+        <h2>Cihazınızda kalan veriler</h2>
+        <ul>
+            <li>Zikir sayılarınız, hedefleriniz, istatistikleriniz, eklediğiniz özel zikirler, seçtiğiniz şehir ve ayarlarınız yalnızca cihazınızda saklanır. Bunları geliştiriciye göndermeyiz.</li>
+            <li>Sure kayıtları uygulamanın içindedir. Dinlemek için internet gerekmez ve neyi dinlediğiniz kaydedilmez.</li>
+        </ul>
+        <h2>Konum</h2>
+        <ul>
+            <li>Konum izni isteğe bağlıdır. İzin vermezseniz şehrinizi listeden seçebilirsiniz. Konum yalnızca uygulama açıkken alınır, arka planda takip edilmez.</li>
+            <li>Kıble yönü ve mesafesi cihazınızda hesaplanır.</li>
+            <li>Şehrinizin adını bulmak için yaklaşık konumunuz (yaklaşık 1 km hassasiyetle) BigDataCloud hizmetine gönderilir.</li>
+            <li>Türkiye'deki namaz vakitleri cihazınızda hesaplanır. Yurt dışındaki bir şehir için o şehrin yaklaşık konumu Aladhan hizmetine gönderilir.</li>
+            <li>Cihaz konumu alınamazsa şehriniz, internet bağlantınızın IP adresinden BigDataCloud veya ipwho.is ile tahmin edilir.</li>
+            <li>Şehir ararken yazdığınız metin OpenStreetMap Nominatim hizmetine gönderilir.</li>
+            <li>Bu isteklerde adınız gönderilmez. Konumunuzu kendi sunucularımızda saklamayız.</li>
+        </ul>
+        <h2>Yedekleme</h2>
+        <p>Yedek dosyası yalnızca siz istediğinizde oluşturulur ve Android dosya seçicisinde sizin seçtiğiniz yere (örneğin Google Drive veya cihaz hafızası) kaydedilir. Geliştirici bu dosyaya erişemez.</p>
+        <h2>Reklamlar</h2>
+        <ul>
+            <li>Ücretsiz sürümde Google AdMob ile reklam gösterilir. Google; reklam kimliği, IP adresi, IP adresinden tahmin edilen yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve teknik tanılama verilerini reklam göstermek, ölçmek ve kötüye kullanımı önlemek için işleyebilir. Reklamlar kişiselleştirilmiş olabilir.</li>
+            <li>Reklam kimliğinizi Android ayarlarındaki Google &gt; Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz.</li>
+            <li>Zikirmatik Pro reklamları kaldırır.</li>
+        </ul>
+        <h2>Satın almalar</h2>
+        <p>Ödemeler Google Play tarafından işlenir. Kart bilgilerinizi görmeyiz ve saklamayız. Uygulama yalnızca Pro satın almanızın geçerli olup olmadığını Google Play'den kontrol eder.</p>
+        <h2>Bildirimler ve sensörler</h2>
+        <ul>
+            <li>Namaz vakti ve tesbihat bildirimleri cihazınızda kurulur. İstediğiniz zaman kapatabilirsiniz.</li>
+            <li>Pusula ve hareket sensörleri yalnızca kıbleyi göstermek için kullanılır; verileri cihazdan çıkmaz.</li>
+        </ul>
+        <h2>Saklama ve silme</h2>
+        <ul>
+            <li>Cihazınızdaki veriler siz silene kadar kalır. Uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda silinir. Yedek dosyasını kaydettiğiniz yerden kendiniz silebilirsiniz.</li>
+            <li>Üçüncü taraf hizmetler, aldıkları verileri kendi politikalarına göre saklar.</li>
+        </ul>
+        <h2>Haklarınız ve çocuklar</h2>
+        <ul>
+            <li>Verilerinizle ilgili sorularınız ve KVKK veya GDPR kapsamındaki talepleriniz için bize yazabilirsiniz.</li>
+            <li>Geliştirici olarak çocuklardan bilerek kişisel bilgi toplamayız.</li>
+        </ul>
+        <h2>Üçüncü taraf hizmetler</h2>
+        <p>Bu hizmetler, internet bağlantısının gereği olarak IP adresinizi de görür.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: reklamlar</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: satın alma ve dağıtım</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: şehir adı, IP ile yaklaşık konum</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: yurt dışı namaz vakitleri</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: şehir arama</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: IP ile yaklaşık konum</li>
+        </ul>
+        <h2>Değişiklikler</h2>
+        <p>Bu politika değişirse güncel hâli ve tarihi bu sayfada yayımlanır.</p>
+        <h2>İletişim</h2>
+        <p>E-posta: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="en" lang="en" class="content-section">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: 17 December 2026</p>
+        <p>This policy explains what data the "Zikirmatik &amp; Namaz Vakitleri" Android app, developed by Muzaffer Özdemir (MZF Digital), uses and why. The app is free, shows ads and offers optional in-app purchases. No account is needed.</p>
+        <h2>Data that stays on your device</h2>
+        <ul>
+            <li>Your dhikr counts, goals, statistics, custom dhikrs, chosen city and settings are stored only on your device. We do not send them to the developer.</li>
+            <li>The surah recordings are included in the app. You can listen without internet, and what you listen to is not recorded.</li>
+        </ul>
+        <h2>Location</h2>
+        <ul>
+            <li>Location permission is optional. Without it, you can choose your city from a list. Location is read only while the app is open and is never tracked in the background.</li>
+            <li>The Qibla direction and distance are calculated on your device.</li>
+            <li>To find the name of your city, your approximate location (to about 1 km) is sent to BigDataCloud.</li>
+            <li>Prayer times in Türkiye are calculated on your device. For a city in another country, the approximate location of that city is sent to Aladhan.</li>
+            <li>If the device location is unavailable, your city is estimated from the IP address of your internet connection using BigDataCloud or ipwho.is.</li>
+            <li>When you search for a city, the text you type is sent to OpenStreetMap Nominatim.</li>
+            <li>Your name is not sent in these requests. We do not store your location on servers of our own.</li>
+        </ul>
+        <h2>Backup</h2>
+        <p>A backup file is created only when you ask for it and is saved where you choose in the Android file picker, such as Google Drive or device storage. The developer cannot access this file.</p>
+        <h2>Advertising</h2>
+        <ul>
+            <li>The free version shows ads through Google AdMob. Google may process your advertising ID, IP address, approximate location estimated from the IP address, device information, ad interactions and diagnostic data to show and measure ads and prevent abuse. Ads may be personalized.</li>
+            <li>You can reset or delete your advertising ID in Android settings under Google &gt; Ads.</li>
+            <li>Zikirmatik Pro removes ads.</li>
+        </ul>
+        <h2>Purchases</h2>
+        <p>Payments are processed by Google Play. We do not see or store your card details. The app only checks with Google Play whether your Pro purchase is valid.</p>
+        <h2>Notifications and sensors</h2>
+        <ul>
+            <li>Prayer time and tasbihat notifications are scheduled on your device. You can turn them off at any time.</li>
+            <li>The compass and motion sensors are used only to show the Qibla; their data does not leave your device.</li>
+        </ul>
+        <h2>Storage and deletion</h2>
+        <ul>
+            <li>Data on your device stays until you delete it. Clearing the app data or uninstalling the app removes it. You can delete a backup file yourself from where you saved it.</li>
+            <li>Third-party services keep the data they receive according to their own policies.</li>
+        </ul>
+        <h2>Your rights and children</h2>
+        <ul>
+            <li>You can write to us with questions about your data and with requests under the GDPR or other data protection laws.</li>
+            <li>As the developer, we do not knowingly collect personal information from children.</li>
+        </ul>
+        <h2>Third-party services</h2>
+        <p>These services also see your IP address, as any internet connection requires.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: ads</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: purchases and distribution</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: city name, approximate location from IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: prayer times outside Türkiye</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: city search</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: approximate location from IP</li>
+        </ul>
+        <h2>Changes</h2>
+        <p>If this policy changes, the current version and its date will be published on this page.</p>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="de" lang="de" class="content-section">
+        <h1>Datenschutzerklärung</h1>
+        <p class="updated">Letzte Aktualisierung: 17. Dezember 2026</p>
+        <p>Diese Erklärung beschreibt, welche Daten die Android-App „Zikirmatik &amp; Namaz Vakitleri“ von Muzaffer Özdemir (MZF Digital) verwendet und warum. Die App ist kostenlos, zeigt Werbung und bietet optionale In-App-Käufe. Ein Konto ist nicht nötig.</p>
+        <h2>Daten, die auf Ihrem Gerät bleiben</h2>
+        <ul>
+            <li>Ihre Dhikr-Zählungen, Ziele, Statistiken, eigenen Dhikrs, die gewählte Stadt und Einstellungen werden nur auf Ihrem Gerät gespeichert. Wir senden sie nicht an den Entwickler.</li>
+            <li>Die Suren-Aufnahmen sind in der App enthalten. Sie können sie ohne Internet hören; was Sie hören, wird nicht aufgezeichnet.</li>
+        </ul>
+        <h2>Standort</h2>
+        <ul>
+            <li>Die Standortberechtigung ist freiwillig. Ohne sie können Sie Ihre Stadt aus einer Liste wählen. Der Standort wird nur bei geöffneter App abgefragt und nie im Hintergrund verfolgt.</li>
+            <li>Richtung und Entfernung der Qibla werden auf Ihrem Gerät berechnet.</li>
+            <li>Um den Namen Ihrer Stadt zu finden, wird Ihr ungefährer Standort (auf etwa 1 km genau) an BigDataCloud gesendet.</li>
+            <li>Gebetszeiten in der Türkei werden auf Ihrem Gerät berechnet. Für eine Stadt in einem anderen Land wird deren ungefährer Standort an Aladhan gesendet.</li>
+            <li>Ist der Gerätestandort nicht verfügbar, wird Ihre Stadt über BigDataCloud oder ipwho.is anhand der IP-Adresse Ihrer Internetverbindung geschätzt.</li>
+            <li>Bei der Stadtsuche wird der eingegebene Text an OpenStreetMap Nominatim gesendet.</li>
+            <li>Ihr Name wird dabei nicht übermittelt. Wir speichern Ihren Standort nicht auf eigenen Servern.</li>
+        </ul>
+        <h2>Sicherung</h2>
+        <p>Eine Sicherungsdatei wird nur auf Ihren Wunsch erstellt und an dem Ort gespeichert, den Sie in der Android-Dateiauswahl wählen, etwa Google Drive oder Gerätespeicher. Der Entwickler hat keinen Zugriff darauf.</p>
+        <h2>Werbung</h2>
+        <ul>
+            <li>Die kostenlose Version zeigt Werbung über Google AdMob. Google kann Werbe-ID, IP-Adresse, den daraus geschätzten ungefähren Standort, Geräteinformationen, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und Missbrauch zu verhindern. Anzeigen können personalisiert sein.</li>
+            <li>Ihre Werbe-ID können Sie in den Android-Einstellungen unter Google &gt; Werbung zurücksetzen oder löschen.</li>
+            <li>Zikirmatik Pro entfernt die Werbung.</li>
+        </ul>
+        <h2>Käufe</h2>
+        <p>Zahlungen werden von Google Play abgewickelt. Wir sehen und speichern keine Kartendaten. Die App prüft bei Google Play nur, ob Ihr Pro-Kauf gültig ist.</p>
+        <h2>Benachrichtigungen und Sensoren</h2>
+        <ul>
+            <li>Benachrichtigungen zu Gebetszeiten und Tasbihat werden auf Ihrem Gerät geplant. Sie können sie jederzeit ausschalten.</li>
+            <li>Kompass und Bewegungssensoren dienen nur der Anzeige der Qibla; ihre Daten verlassen das Gerät nicht.</li>
+        </ul>
+        <h2>Speicherung und Löschung</h2>
+        <ul>
+            <li>Daten auf Ihrem Gerät bleiben, bis Sie sie löschen. Beim Löschen der App-Daten oder Deinstallieren der App werden sie entfernt. Eine Sicherungsdatei können Sie am Speicherort selbst löschen.</li>
+            <li>Drittanbieter speichern erhaltene Daten nach ihren eigenen Richtlinien.</li>
+        </ul>
+        <h2>Ihre Rechte und Kinder</h2>
+        <ul>
+            <li>Bei Fragen zu Ihren Daten und für Anfragen nach der DSGVO können Sie uns schreiben.</li>
+            <li>Als Entwickler erfassen wir wissentlich keine personenbezogenen Daten von Kindern.</li>
+        </ul>
+        <h2>Drittanbieter-Dienste</h2>
+        <p>Diese Dienste sehen technisch bedingt auch Ihre IP-Adresse.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: Werbung</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: Käufe und Vertrieb</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: Stadtname, ungefährer Standort per IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: Gebetszeiten außerhalb der Türkei</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: Stadtsuche</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: ungefährer Standort per IP</li>
+        </ul>
+        <h2>Änderungen</h2>
+        <p>Ändert sich diese Erklärung, werden die aktuelle Fassung und ihr Datum auf dieser Seite veröffentlicht.</p>
+        <h2>Kontakt</h2>
+        <p>E-Mail: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="ru" lang="ru" class="content-section">
+        <h1>Политика конфиденциальности</h1>
+        <p class="updated">Последнее обновление: 17 декабря 2026 г.</p>
+        <p>Здесь описано, какие данные и зачем использует Android-приложение «Zikirmatik &amp; Namaz Vakitleri», разработчик — Muzaffer Özdemir (MZF Digital). Приложение бесплатное, показывает рекламу и предлагает необязательные покупки. Учётная запись не нужна.</p>
+        <h2>Данные, которые остаются на устройстве</h2>
+        <ul>
+            <li>Счёт зикров, цели, статистика, ваши собственные зикры, выбранный город и настройки хранятся только на вашем устройстве. Мы не отправляем их разработчику.</li>
+            <li>Записи сур входят в приложение. Слушать их можно без интернета; то, что вы слушаете, не записывается.</li>
+        </ul>
+        <h2>Местоположение</h2>
+        <ul>
+            <li>Разрешение на доступ к местоположению необязательно. Без него город можно выбрать из списка. Местоположение определяется только при открытом приложении и не отслеживается в фоне.</li>
+            <li>Направление на Киблу и расстояние вычисляются на устройстве.</li>
+            <li>Чтобы узнать название города, ваше приблизительное местоположение (с точностью около 1 км) отправляется в BigDataCloud.</li>
+            <li>Время намаза в Турции рассчитывается на устройстве. Для города в другой стране приблизительные координаты этого города отправляются в Aladhan.</li>
+            <li>Если местоположение устройства недоступно, город определяется по IP-адресу через BigDataCloud или ipwho.is.</li>
+            <li>При поиске города введённый текст отправляется в OpenStreetMap Nominatim.</li>
+            <li>Ваше имя в этих запросах не передаётся. Мы не храним ваше местоположение на собственных серверах.</li>
+        </ul>
+        <h2>Резервная копия</h2>
+        <p>Файл копии создаётся только по вашему запросу и сохраняется там, где вы укажете в окне выбора файлов Android, например в Google Drive или памяти устройства. У разработчика нет доступа к этому файлу.</p>
+        <h2>Реклама</h2>
+        <ul>
+            <li>В бесплатной версии реклама показывается через Google AdMob. Google может обрабатывать рекламный идентификатор, IP-адрес, определённое по нему приблизительное местоположение, сведения об устройстве, взаимодействие с рекламой и диагностические данные для показа и оценки рекламы и предотвращения злоупотреблений. Реклама может быть персонализированной.</li>
+            <li>Сбросить или удалить рекламный идентификатор можно в настройках Android: Google &gt; Реклама.</li>
+            <li>Zikirmatik Pro убирает рекламу.</li>
+        </ul>
+        <h2>Покупки</h2>
+        <p>Платежи обрабатывает Google Play. Мы не видим и не храним данные карты. Приложение лишь проверяет в Google Play, действительна ли покупка Pro.</p>
+        <h2>Уведомления и датчики</h2>
+        <ul>
+            <li>Уведомления о времени намаза и тасбихате создаются на устройстве. Их можно отключить в любой момент.</li>
+            <li>Компас и датчики движения нужны только для показа Киблы; их данные не покидают устройство.</li>
+        </ul>
+        <h2>Хранение и удаление</h2>
+        <ul>
+            <li>Данные остаются на устройстве, пока вы их не удалите. Они стираются при очистке данных приложения или его удалении. Файл копии можно удалить самостоятельно там, где вы его сохранили.</li>
+            <li>Сторонние сервисы хранят полученные данные по своим правилам.</li>
+        </ul>
+        <h2>Ваши права и дети</h2>
+        <ul>
+            <li>С вопросами о своих данных и запросами по законам о защите данных, включая GDPR, вы можете написать нам.</li>
+            <li>Как разработчик, мы сознательно не собираем личную информацию детей.</li>
+        </ul>
+        <h2>Сторонние сервисы</h2>
+        <p>Эти сервисы также видят ваш IP-адрес, как при любом подключении к интернету.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: реклама</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: покупки и распространение</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: название города, приблизительное местоположение по IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: время намаза за пределами Турции</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: поиск города</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: приблизительное местоположение по IP</li>
+        </ul>
+        <h2>Изменения</h2>
+        <p>Если политика изменится, актуальная версия и её дата появятся на этой странице.</p>
+        <h2>Контакты</h2>
+        <p>Эл. почта: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="ar" lang="ar" class="content-section rtl">
+        <h1>سياسة الخصوصية</h1>
+        <p class="updated">آخر تحديث: 17 ديسمبر 2026</p>
+        <p>توضح هذه السياسة البيانات التي يستخدمها تطبيق أندرويد "Zikirmatik &amp; Namaz Vakitleri"، الذي طوّره Muzaffer Özdemir (MZF Digital)، وسبب استخدامها. التطبيق مجاني ويعرض إعلانات ويتيح عمليات شراء اختيارية، ولا يتطلب إنشاء حساب.</p>
+        <h2>بيانات تبقى على جهازك</h2>
+        <ul>
+            <li>تُحفظ أعداد الأذكار والأهداف والإحصاءات والأذكار التي أضفتها والمدينة المختارة والإعدادات على جهازك فقط، ولا نرسلها إلى المطوّر.</li>
+            <li>تسجيلات السور مضمّنة في التطبيق. يمكنك الاستماع دون إنترنت، ولا يُسجَّل ما تستمع إليه.</li>
+        </ul>
+        <h2>الموقع</h2>
+        <ul>
+            <li>إذن الموقع اختياري. من دونه يمكنك اختيار مدينتك من القائمة. يُقرأ الموقع أثناء فتح التطبيق فقط ولا يُتتبَّع في الخلفية.</li>
+            <li>يُحسب اتجاه القبلة والمسافة على جهازك.</li>
+            <li>لمعرفة اسم مدينتك يُرسل موقعك التقريبي (بدقة نحو كيلومتر واحد) إلى خدمة BigDataCloud.</li>
+            <li>تُحسب مواقيت الصلاة في تركيا على جهازك. أما المدن في البلدان الأخرى فيُرسل الموقع التقريبي للمدينة إلى خدمة Aladhan.</li>
+            <li>إذا تعذر تحديد موقع الجهاز، تُقدَّر مدينتك من عنوان IP لاتصالك عبر BigDataCloud أو ipwho.is.</li>
+            <li>عند البحث عن مدينة يُرسل النص الذي تكتبه إلى OpenStreetMap Nominatim.</li>
+            <li>لا يُرسل اسمك في هذه الطلبات، ولا نحفظ موقعك على خوادم خاصة بنا.</li>
+        </ul>
+        <h2>النسخ الاحتياطي</h2>
+        <p>لا يُنشأ ملف النسخة الاحتياطية إلا بطلبك، ويُحفظ في المكان الذي تختاره في نافذة ملفات أندرويد، مثل Google Drive أو ذاكرة الجهاز. لا يستطيع المطوّر الوصول إلى هذا الملف.</p>
+        <h2>الإعلانات</h2>
+        <ul>
+            <li>تعرض النسخة المجانية إعلانات عبر Google AdMob. قد تعالج Google معرّف الإعلانات وعنوان IP والموقع التقريبي المقدَّر منه ومعلومات الجهاز والتفاعل مع الإعلانات وبيانات التشخيص لعرض الإعلانات وقياسها ومنع إساءة الاستخدام. قد تكون الإعلانات مخصّصة.</li>
+            <li>يمكنك إعادة تعيين معرّف الإعلانات أو حذفه من إعدادات أندرويد، قسم Google ثم الإعلانات.</li>
+            <li>يزيل Zikirmatik Pro الإعلانات.</li>
+        </ul>
+        <h2>المشتريات</h2>
+        <p>تعالج Google Play المدفوعات. لا نرى بيانات بطاقتك ولا نحفظها. يتحقق التطبيق من Google Play فقط من صلاحية شراء Pro.</p>
+        <h2>الإشعارات والمستشعرات</h2>
+        <ul>
+            <li>تُجدول إشعارات مواقيت الصلاة والتسبيحات على جهازك، ويمكنك إيقافها في أي وقت.</li>
+            <li>تُستخدم البوصلة ومستشعرات الحركة لإظهار القبلة فقط، ولا تغادر بياناتها جهازك.</li>
+        </ul>
+        <h2>الاحتفاظ والحذف</h2>
+        <ul>
+            <li>تبقى البيانات على جهازك حتى تحذفها. تُزال عند مسح بيانات التطبيق أو إلغاء تثبيته. ويمكنك حذف ملف النسخة الاحتياطية بنفسك من مكان حفظه.</li>
+            <li>تحتفظ خدمات الأطراف الثالثة بالبيانات التي تتلقاها وفق سياساتها.</li>
+        </ul>
+        <h2>حقوقك والأطفال</h2>
+        <ul>
+            <li>يمكنك مراسلتنا بشأن أسئلتك عن بياناتك وطلباتك بموجب GDPR أو قوانين حماية البيانات الأخرى.</li>
+            <li>بصفتنا المطوّر، لا نجمع عن علم معلومات شخصية من الأطفال.</li>
+        </ul>
+        <h2>خدمات الأطراف الثالثة</h2>
+        <p>ترى هذه الخدمات أيضًا عنوان IP الخاص بك كما هو الحال في أي اتصال بالإنترنت.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: الإعلانات</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: المشتريات والتوزيع</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: اسم المدينة والموقع التقريبي من IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: مواقيت الصلاة خارج تركيا</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: البحث عن مدينة</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: الموقع التقريبي من IP</li>
+        </ul>
+        <h2>التغييرات</h2>
+        <p>إذا تغيرت هذه السياسة، تُنشر النسخة الحالية وتاريخها في هذه الصفحة.</p>
+        <h2>اتصل بنا</h2>
+        <p>البريد الإلكتروني: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="ur" lang="ur" class="content-section rtl">
+        <h1>رازداری کی پالیسی</h1>
+        <p class="updated">آخری تازہ کاری: 17 دسمبر 2026</p>
+        <p>یہ پالیسی بتاتی ہے کہ Muzaffer Özdemir (MZF Digital) کی تیار کردہ اینڈرائیڈ ایپ "Zikirmatik &amp; Namaz Vakitleri" کون سا ڈیٹا اور کیوں استعمال کرتی ہے۔ ایپ مفت ہے، اشتہارات دکھاتی ہے اور اختیاری خریداری کی سہولت دیتی ہے۔ اکاؤنٹ کی ضرورت نہیں۔</p>
+        <h2>آپ کے آلے پر رہنے والا ڈیٹا</h2>
+        <ul>
+            <li>آپ کے ذکر کی گنتی، اہداف، اعداد و شمار، ذاتی ذکر، منتخب شہر اور ترتیبات صرف آپ کے آلے پر محفوظ ہوتی ہیں۔ ہم انہیں ڈویلپر کو نہیں بھیجتے۔</li>
+            <li>سورتوں کی ریکارڈنگ ایپ میں شامل ہے۔ آپ انٹرنیٹ کے بغیر سن سکتے ہیں، اور آپ جو سنتے ہیں وہ ریکارڈ نہیں ہوتا۔</li>
+        </ul>
+        <h2>مقام</h2>
+        <ul>
+            <li>مقام کی اجازت اختیاری ہے۔ اجازت کے بغیر آپ فہرست سے شہر چن سکتے ہیں۔ مقام صرف ایپ کھلی ہونے پر لیا جاتا ہے، پس منظر میں ٹریک نہیں ہوتا۔</li>
+            <li>قبلہ کی سمت اور فاصلہ آپ کے آلے پر شمار ہوتا ہے۔</li>
+            <li>شہر کا نام معلوم کرنے کے لیے آپ کا تخمینی مقام (تقریباً 1 کلومیٹر تک) BigDataCloud کو بھیجا جاتا ہے۔</li>
+            <li>ترکی کے نماز کے اوقات آپ کے آلے پر شمار ہوتے ہیں۔ دوسرے ملک کے شہر کے لیے اس شہر کا تخمینی مقام Aladhan کو بھیجا جاتا ہے۔</li>
+            <li>اگر آلے کا مقام نہ ملے تو BigDataCloud یا ipwho.is کے ذریعے آپ کے انٹرنیٹ کے IP پتے سے شہر کا اندازہ لگایا جاتا ہے۔</li>
+            <li>شہر تلاش کرتے وقت آپ کا لکھا ہوا متن OpenStreetMap Nominatim کو بھیجا جاتا ہے۔</li>
+            <li>ان درخواستوں میں آپ کا نام نہیں بھیجا جاتا۔ ہم آپ کا مقام اپنے سرورز پر محفوظ نہیں کرتے۔</li>
+        </ul>
+        <h2>بیک اپ</h2>
+        <p>بیک اپ فائل صرف آپ کے کہنے پر بنتی ہے اور اینڈرائیڈ فائل پکر میں آپ کی منتخب جگہ، مثلاً Google Drive یا آلے کی میموری، میں محفوظ ہوتی ہے۔ ڈویلپر اس فائل تک رسائی نہیں رکھتا۔</p>
+        <h2>اشتہارات</h2>
+        <ul>
+            <li>مفت ورژن میں Google AdMob کے ذریعے اشتہارات دکھائے جاتے ہیں۔ Google اشتہارات دکھانے، ان کی پیمائش اور غلط استعمال روکنے کے لیے اشتہاری شناخت، IP پتہ، اس سے اندازہ کردہ تخمینی مقام، آلے کی معلومات، اشتہارات کے ساتھ تعامل اور تشخیصی ڈیٹا پر کارروائی کر سکتا ہے۔ اشتہارات ذاتی نوعیت کے ہو سکتے ہیں۔</li>
+            <li>آپ اینڈرائیڈ کی ترتیبات میں Google اور پھر اشتہارات کے حصے سے اپنی اشتہاری شناخت ری سیٹ یا حذف کر سکتے ہیں۔</li>
+            <li>Zikirmatik Pro اشتہارات ہٹا دیتا ہے۔</li>
+        </ul>
+        <h2>خریداری</h2>
+        <p>ادائیگی Google Play کے ذریعے ہوتی ہے۔ ہم آپ کے کارڈ کی تفصیل نہ دیکھتے ہیں نہ محفوظ کرتے ہیں۔ ایپ صرف Google Play سے جانچتی ہے کہ آپ کی Pro خریداری درست ہے یا نہیں۔</p>
+        <h2>اطلاعات اور سینسر</h2>
+        <ul>
+            <li>نماز کے اوقات اور تسبیحات کی اطلاعات آپ کے آلے پر طے ہوتی ہیں۔ آپ انہیں کسی بھی وقت بند کر سکتے ہیں۔</li>
+            <li>کمپاس اور حرکت کے سینسر صرف قبلہ دکھانے کے لیے استعمال ہوتے ہیں؛ ان کا ڈیٹا آلے سے باہر نہیں جاتا۔</li>
+        </ul>
+        <h2>محفوظ رکھنا اور حذف کرنا</h2>
+        <ul>
+            <li>آلے پر موجود ڈیٹا آپ کے حذف کرنے تک رہتا ہے۔ ایپ کا ڈیٹا صاف کرنے یا ایپ ہٹانے پر یہ مٹ جاتا ہے۔ بیک اپ فائل آپ خود اس کی جگہ سے حذف کر سکتے ہیں۔</li>
+            <li>فریق ثالث کی خدمات موصولہ ڈیٹا اپنی پالیسیوں کے مطابق رکھتی ہیں۔</li>
+        </ul>
+        <h2>آپ کے حقوق اور بچے</h2>
+        <ul>
+            <li>اپنے ڈیٹا سے متعلق سوالات اور GDPR یا ڈیٹا کے تحفظ کے دیگر قوانین کے تحت درخواستوں کے لیے آپ ہمیں لکھ سکتے ہیں۔</li>
+            <li>بطور ڈویلپر ہم جان بوجھ کر بچوں کی ذاتی معلومات جمع نہیں کرتے۔</li>
+        </ul>
+        <h2>فریق ثالث کی خدمات</h2>
+        <p>انٹرنیٹ کنکشن کی نوعیت کی وجہ سے یہ خدمات آپ کا IP پتہ بھی دیکھتی ہیں۔</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: اشتہارات</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: خریداری اور تقسیم</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: شہر کا نام، IP سے تخمینی مقام</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: ترکی سے باہر نماز کے اوقات</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: شہر کی تلاش</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: IP سے تخمینی مقام</li>
+        </ul>
+        <h2>تبدیلیاں</h2>
+        <p>اگر یہ پالیسی بدلے تو تازہ ورژن اور اس کی تاریخ اسی صفحے پر شائع ہوگی۔</p>
+        <h2>رابطہ کریں</h2>
+        <p>ای میل: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="fr" lang="fr" class="content-section">
+        <h1>Politique de confidentialité</h1>
+        <p class="updated">Dernière mise à jour : 17 décembre 2026</p>
+        <p>Cette politique explique quelles données l'application Android « Zikirmatik &amp; Namaz Vakitleri », développée par Muzaffer Özdemir (MZF Digital), utilise et pourquoi. L'application est gratuite, affiche des publicités et propose des achats facultatifs. Aucun compte n'est nécessaire.</p>
+        <h2>Données conservées sur votre appareil</h2>
+        <ul>
+            <li>Vos comptes de dhikr, objectifs, statistiques, dhikrs personnels, ville choisie et réglages sont enregistrés uniquement sur votre appareil. Nous ne les envoyons pas au développeur.</li>
+            <li>Les enregistrements des sourates sont inclus dans l'application. Vous pouvez les écouter sans internet et vos écoutes ne sont pas enregistrées.</li>
+        </ul>
+        <h2>Localisation</h2>
+        <ul>
+            <li>L'autorisation de localisation est facultative. Sans elle, vous pouvez choisir votre ville dans une liste. La position est lue uniquement lorsque l'application est ouverte, jamais suivie en arrière-plan.</li>
+            <li>La direction et la distance de la Qibla sont calculées sur votre appareil.</li>
+            <li>Pour trouver le nom de votre ville, votre position approximative (à environ 1 km près) est envoyée à BigDataCloud.</li>
+            <li>Les heures de prière en Turquie sont calculées sur votre appareil. Pour une ville d'un autre pays, la position approximative de cette ville est envoyée à Aladhan.</li>
+            <li>Si la position de l'appareil est indisponible, votre ville est estimée à partir de l'adresse IP de votre connexion via BigDataCloud ou ipwho.is.</li>
+            <li>Lorsque vous cherchez une ville, le texte saisi est envoyé à OpenStreetMap Nominatim.</li>
+            <li>Votre nom n'est pas transmis dans ces requêtes. Nous ne conservons pas votre position sur nos propres serveurs.</li>
+        </ul>
+        <h2>Sauvegarde</h2>
+        <p>Un fichier de sauvegarde n'est créé qu'à votre demande et est enregistré à l'endroit choisi dans le sélecteur de fichiers Android, par exemple Google Drive ou la mémoire de l'appareil. Le développeur n'y a pas accès.</p>
+        <h2>Publicité</h2>
+        <ul>
+            <li>La version gratuite affiche des publicités via Google AdMob. Google peut traiter votre identifiant publicitaire, votre adresse IP, la position approximative qui en est déduite, des informations sur l'appareil, vos interactions avec les annonces et des données de diagnostic pour afficher et mesurer les annonces et prévenir les abus. Les annonces peuvent être personnalisées.</li>
+            <li>Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android, sous Google &gt; Annonces.</li>
+            <li>Zikirmatik Pro supprime les publicités.</li>
+        </ul>
+        <h2>Achats</h2>
+        <p>Les paiements sont traités par Google Play. Nous ne voyons pas et ne conservons pas vos données de carte. L'application vérifie seulement auprès de Google Play si votre achat Pro est valide.</p>
+        <h2>Notifications et capteurs</h2>
+        <ul>
+            <li>Les notifications de prière et de tasbihat sont programmées sur votre appareil. Vous pouvez les désactiver à tout moment.</li>
+            <li>La boussole et les capteurs de mouvement servent uniquement à indiquer la Qibla ; leurs données ne quittent pas l'appareil.</li>
+        </ul>
+        <h2>Conservation et suppression</h2>
+        <ul>
+            <li>Les données de votre appareil y restent jusqu'à ce que vous les supprimiez. Effacer les données de l'application ou la désinstaller les supprime. Vous pouvez supprimer vous-même un fichier de sauvegarde là où vous l'avez enregistré.</li>
+            <li>Les services tiers conservent les données reçues selon leurs propres politiques.</li>
+        </ul>
+        <h2>Vos droits et les enfants</h2>
+        <ul>
+            <li>Vous pouvez nous écrire pour toute question sur vos données et pour toute demande au titre du RGPD.</li>
+            <li>En tant que développeur, nous ne collectons pas sciemment d'informations personnelles auprès d'enfants.</li>
+        </ul>
+        <h2>Services tiers</h2>
+        <p>Ces services voient aussi votre adresse IP, comme l'exige toute connexion internet.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: publicités</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: achats et distribution</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: nom de la ville, position approximative par IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: heures de prière hors de Turquie</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: recherche de ville</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: position approximative par IP</li>
+        </ul>
+        <h2>Modifications</h2>
+        <p>Si cette politique change, la version en vigueur et sa date seront publiées sur cette page.</p>
+        <h2>Contact</h2>
+        <p>E-mail: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+
+    <div id="id" lang="id" class="content-section">
+        <h1>Kebijakan Privasi</h1>
+        <p class="updated">Terakhir diperbarui: 17 Desember 2026</p>
+        <p>Kebijakan ini menjelaskan data apa yang digunakan aplikasi Android "Zikirmatik &amp; Namaz Vakitleri", yang dikembangkan oleh Muzaffer Özdemir (MZF Digital), dan alasannya. Aplikasi ini gratis, menampilkan iklan, dan menawarkan pembelian opsional. Tidak perlu akun.</p>
+        <h2>Data yang tetap di perangkat Anda</h2>
+        <ul>
+            <li>Hitungan dzikir, target, statistik, dzikir pribadi, kota pilihan, dan pengaturan Anda hanya disimpan di perangkat. Kami tidak mengirimkannya kepada pengembang.</li>
+            <li>Rekaman surah sudah ada di dalam aplikasi. Anda dapat mendengarkannya tanpa internet, dan apa yang Anda dengarkan tidak dicatat.</li>
+        </ul>
+        <h2>Lokasi</h2>
+        <ul>
+            <li>Izin lokasi bersifat opsional. Tanpa izin, Anda dapat memilih kota dari daftar. Lokasi hanya dibaca saat aplikasi terbuka dan tidak pernah dilacak di latar belakang.</li>
+            <li>Arah dan jarak Kiblat dihitung di perangkat Anda.</li>
+            <li>Untuk menemukan nama kota, perkiraan lokasi Anda (hingga sekitar 1 km) dikirim ke BigDataCloud.</li>
+            <li>Waktu sholat di Turki dihitung di perangkat Anda. Untuk kota di negara lain, perkiraan lokasi kota tersebut dikirim ke Aladhan.</li>
+            <li>Jika lokasi perangkat tidak tersedia, kota Anda diperkirakan dari alamat IP koneksi internet melalui BigDataCloud atau ipwho.is.</li>
+            <li>Saat Anda mencari kota, teks yang Anda ketik dikirim ke OpenStreetMap Nominatim.</li>
+            <li>Nama Anda tidak dikirim dalam permintaan ini. Kami tidak menyimpan lokasi Anda di server kami sendiri.</li>
+        </ul>
+        <h2>Cadangan</h2>
+        <p>File cadangan hanya dibuat atas permintaan Anda dan disimpan di tempat yang Anda pilih di pemilih file Android, seperti Google Drive atau penyimpanan perangkat. Pengembang tidak dapat mengakses file ini.</p>
+        <h2>Iklan</h2>
+        <ul>
+            <li>Versi gratis menampilkan iklan melalui Google AdMob. Google dapat memproses ID iklan, alamat IP, perkiraan lokasi dari alamat IP, informasi perangkat, interaksi dengan iklan, dan data diagnostik untuk menampilkan serta mengukur iklan dan mencegah penyalahgunaan. Iklan dapat dipersonalisasi.</li>
+            <li>Anda dapat menyetel ulang atau menghapus ID iklan di pengaturan Android pada Google &gt; Iklan.</li>
+            <li>Zikirmatik Pro menghilangkan iklan.</li>
+        </ul>
+        <h2>Pembelian</h2>
+        <p>Pembayaran diproses oleh Google Play. Kami tidak melihat atau menyimpan data kartu Anda. Aplikasi hanya memeriksa ke Google Play apakah pembelian Pro Anda berlaku.</p>
+        <h2>Notifikasi dan sensor</h2>
+        <ul>
+            <li>Notifikasi waktu sholat dan tasbihat dijadwalkan di perangkat Anda. Anda dapat mematikannya kapan saja.</li>
+            <li>Kompas dan sensor gerak hanya digunakan untuk menunjukkan Kiblat; datanya tidak keluar dari perangkat.</li>
+        </ul>
+        <h2>Penyimpanan dan penghapusan</h2>
+        <ul>
+            <li>Data di perangkat tetap ada sampai Anda menghapusnya. Data hilang saat Anda menghapus data aplikasi atau mencopot aplikasi. File cadangan dapat Anda hapus sendiri dari tempat penyimpanannya.</li>
+            <li>Layanan pihak ketiga menyimpan data yang diterima sesuai kebijakan mereka sendiri.</li>
+        </ul>
+        <h2>Hak Anda dan anak-anak</h2>
+        <ul>
+            <li>Anda dapat menghubungi kami untuk pertanyaan tentang data Anda dan permintaan berdasarkan GDPR atau undang-undang perlindungan data lainnya.</li>
+            <li>Sebagai pengembang, kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak.</li>
+        </ul>
+        <h2>Layanan pihak ketiga</h2>
+        <p>Layanan ini juga melihat alamat IP Anda, sebagaimana diperlukan oleh setiap koneksi internet.</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/partner-sites"><bdi>Google AdMob</bdi></a>: iklan</li>
+            <li><a href="https://policies.google.com/privacy"><bdi>Google Play</bdi></a>: pembelian dan distribusi</li>
+            <li><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy"><bdi>BigDataCloud</bdi></a>: nama kota, perkiraan lokasi dari IP</li>
+            <li><a href="https://aladhan.com"><bdi>Aladhan</bdi></a>: waktu sholat di luar Turki</li>
+            <li><a href="https://osmfoundation.org/wiki/Privacy_Policy"><bdi>OpenStreetMap Nominatim</bdi></a>: pencarian kota</li>
+            <li><a href="https://ipwhois.io/privacy"><bdi>ipwho.is</bdi></a>: perkiraan lokasi dari IP</li>
+        </ul>
+        <h2>Perubahan</h2>
+        <p>Jika kebijakan ini berubah, versi terbaru dan tanggalnya akan diterbitkan di halaman ini.</p>
+        <h2>Kontak</h2>
+        <p>Email: <a href="mailto:muzafferozdemir96@gmail.com"><bdi>muzafferozdemir96@gmail.com</bdi></a></p>
+    </div>
+</div>
+
+<script>
+    function changeLanguage() {
+        var lang = document.getElementById("langSwitch").value;
+        document.querySelectorAll(".content-section").forEach(function(el) {
+            el.classList.toggle("active", el.id === lang);
+        });
+        document.documentElement.lang = lang;
+    }
+
+    // Sayfa telefonun diliyle açılır; desteklenmeyen dillerde İngilizce gösterilir
+    var select = document.getElementById("langSwitch");
+    var deviceLang = (navigator.language || "tr").slice(0, 2).toLowerCase();
+    if (deviceLang === "in") deviceLang = "id";
+    select.value = document.getElementById(deviceLang) ? deviceLang : "en";
+    changeLanguage();
+</script>
+
+</body>
+</html>
